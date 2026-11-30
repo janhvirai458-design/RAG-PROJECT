@@ -1,0 +1,44 @@
+# Agent orchestration and RAG
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langgraph
+
+# Vector store and hybrid dense + BM25 sparse retrieval
+qdrant-client
+langchain-qdrant
+fastembed
+rank-bm25
+
+# API service and streamed agent responses
+fastapi
+uvicorn[standard]
+sse-starlette
+python-multipart
+pydantic
+pydantic-settings
+python-dotenv
+
+# Web/HTTP requests and production resilience
+httpx
+requests
+tenacity
+orjson
+
+# Documents, websites, and codebase ingestion
+pypdf
+python-docx
+beautifulsoup4
+lxml
+markdownify
+GitPython
+PyGithub
+tree-sitter
+tree-sitter-language-pack
+
+# Logging and token utilities
+structlog
+rich
+tiktoken
+
